@@ -1,0 +1,74 @@
+        .first_div
+        {
+            background-color: bisque;
+            width: 700px;
+            height: 100px;
+            margin: 10px;
+        }
+        .final_div
+        {
+            display: flex;
+            flex-direction: row;
+        }
+        .second_div
+        {
+            background-color: bisque;
+            width: 700px;
+            height: 250px;
+            margin: 10px;
+        }
+        form
+        {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center; 
+        }
+        .choose, .time
+        {
+            width: 120px;
+            height: 20px;
+            margin: 15px;
+        }
+        #checkButton, #checkButton2
+        {
+            height: 30px;
+            border-radius: 10px;
+            width: 200px;
+        }
+        .answer
+        {
+            background-color: bisque;
+            width: 700px;
+            height: 200px;
+            margin: 10px;
+        }
+        .tickets
+        {
+            font-size: 20px;
+            padding: 10px;
+        }
+        td
+        {
+            border: 1px solid grey;
+        }
+        .choose_buttons {
+            border: 1px solid grey;
+            width: 430px;
+            height: 150px;
+
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px; 
+            align-items: center;
+            justify-content: center;
+        }   
+        .price, .text_here
+        {
+            font-size: 20px;
+        }
+        .final_div
+        {
+            margin-left: 600px;
+            margin-top: -10px;
+        }

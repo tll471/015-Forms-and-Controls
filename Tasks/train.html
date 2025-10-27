@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Train</title>
+</head>
+<body>
+
+    <div class="first_div">
+        <form>
+        <p class="text">Direction: </p>
+        <select name="currency" class="choose">
+            <option value="Odessa - Lviv" selected>Odessa - Lviv</option>
+            <option value="Odessa - Kyiv">Odessa - Kyiv</option>
+            <option value="Kyiv - Lviv">Kyiv - Lviv</option>
+        </select>
+        <p class="text">Date: </p>
+        <input type="date" name="input_date" class="time">
+
+        <button id="checkButton" type="button">Search</button>
+        </form>
+    </div>
+
+    <div class="second_div">
+        <form>
+        <p class="text">Direction: </p>
+        <select name="currency" class="choose">
+            <option value="Odessa - Lviv" selected>Odessa - Lviv</option>
+            <option value="Odessa - Kyiv">Odessa - Kyiv</option>
+            <option value="Kyiv - Lviv">Kyiv - Lviv</option>
+        </select>
+        <p class="text">Date: </p>
+        <input type="date" name="input_date" class="time">
+
+        <button id="checkButton2" type="button">Search</button>
+        </form>
+        <form class="form_input">
+        <div class="choose_buttons">
+            <input type="checkbox" value="1"> 1
+            <input type="checkbox" value="2"> 2
+            <input type="checkbox" value="3"> 3
+            <input type="checkbox" value="4"> 4
+            <input type="checkbox" value="5"> 5
+            <input type="checkbox" value="6"> 6
+            <input type="checkbox" value="7"> 7
+            <input type="checkbox" value="8"> 8
+            <input type="checkbox" value="9"> 9
+            <input type="checkbox" value="10"> 10
+            <input type="checkbox" value="11"> 11
+            <input type="checkbox" value="12"> 12
+            <input type="checkbox" value="13"> 13
+            <input type="checkbox" value="14"> 14
+            <input type="checkbox" value="15"> 15
+            <input type="checkbox" value="16"> 16
+            <input type="checkbox" value="17"> 17
+            <input type="checkbox" value="18"> 18
+            <input type="checkbox" value="19"> 19
+            <input type="checkbox" value="20"> 20
+        </form>
+            
+        </div>
+            <div class="final_div">
+                <p class="price">Price:</p>
+                <p class="text_here"></p>
+            </div>
+    </div>
+
+    <div class="answer">
+        <p class="tickets">My tickets: </p>
+        <table>
+        <tr>
+            <td>Direction</td>
+            <td>Date</td>
+            <td>Seat</td>
+        </tr>
+        <tr>
+            <td id="one"></td>
+            <td id="two"></td>
+            <td id="three">1</td>
+        </tr>
+        <tr>
+            <td id="four"></td>
+            <td id="five"></td>
+            <td id="six">-</td>
+        </tr>
+</table>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
